@@ -81,6 +81,9 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 * (SpongeTroN86) feat: add date-to-epoch helper state (`Control.planTargetTimeInput`)
 * (SpongeTroN86) feat: add 5-second rate limit, duplicate filtering, session energy validation, and automatic state reset on blocked commands
 
+[Older versions](CHANGELOG_OLD.md)
+
+
 ## License
 
 MIT License
