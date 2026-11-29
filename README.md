@@ -53,6 +53,10 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (SpongeTroN86) Sanitized parameter object IDs strictly to `[a-zA-Z0-9_-]` per segment while preserving channel hierarchy
+* (SpongeTroN86) Linked `CHANGELOG_OLD.md` in `README.md`
+
 ### 0.5.0 (2026-11-29)
 * (SpongeTroN86) Added admin button to manually clean up orphaned `Parameter.*` and `Control.*` states while protecting states with active `common.custom` settings (e.g., History, InfluxDB, SQL)
 * (SpongeTroN86) Revoked write permissions (`write: false`) for unauthorized or inactive states on startup instead of automatically deleting them
