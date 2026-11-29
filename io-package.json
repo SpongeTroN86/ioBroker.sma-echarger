@@ -2,8 +2,21 @@
   "common": {
     "name": "sma-echarger",
     "messagebox": true,
-    "version": "0.5.0",
+    "version": "0.5.1",
     "news": {
+      "0.5.1": {
+        "en": "Sanitized parameter object IDs strictly to `[a-zA-Z0-9_-]` per segment while preserving channel hierarchy\nLinked `CHANGELOG_OLD.md` in `README.md`",
+        "de": "Parameter-Objekt-IDs strikt auf `[a-zA-Z0-9_-]` pro Segment unter Beibehaltung der Kanalhierarchie\nLink zu `Changelog_OLD.md` in `README.md`",
+        "ru": "Идентификаторы очищенных объектов параметров строго равны `[a-zA-Z0-9_-]` на сегмент при сохранении иерархии каналов\nСвязанный файл «ChangeLog_old.md» в файле «README.md»",
+        "pt": "Limpeza restrita a `[a-zA-z0-9_-]` por segmento, preservando a hierarquia do canal\nLigou `changelog_old.md` em `README.md`",
+        "nl": "De parameterobject-ID's zijn strikt gezuiverd tot `[a-zA-Z0-9_-]` per segment, met behoud van de kanaalhiërarchie\nGekoppeld aan `Changelog_old.md` in `README.md`",
+        "fr": "ID d'objet paramétrés strictement à « [a-Za-Z0-9_-] » par segment, tout en préservant la hiérarchie des canaux\nLié « CHANGELOG_OLD.md » dans « README.md »",
+        "it": "ID oggetto dei parametri purificati a «[A-ZA-Z0-9_-]» per segmento mantenendo la gerarchia dei canali\nLink `changelog_old.md` in `README.md`",
+        "es": "Limpió los ID de objeto de parámetros estrictamente según [a-zA-Z0-9_-] `por segmento, conservando la jerarquía de canales\nVinculó `ChangeLog_old.md` en `README.md`",
+        "pl": "Odkażone identyfikatory obiektów parametrów ściśle według `[a-zA-Z0-9_-]` na segment przy zachowaniu hierarchii kanałów\nPołączone `Changelog_old.md` w `README.md`",
+        "uk": "Санітарні ідентифікатори об'єкта параметрів строго до `[a-zA-z0-9_-]` на сегмент, зберігаючи ієрархію каналу\nПов'язаний `Changelog_old.md` у `README.md`",
+        "zh-cn": "在保留频道层次结构的同时，将每个分段的参数对象 ID 严格过滤为 '[a-za-z0-9_-]'\n在 `README.md` 中链接了 `ChangeLog_old.md`"
+      },
       "0.5.0": {
         "en": "Added admin button to manually clean up orphaned `Parameter.*` and `Control.*` states while protecting states with active `common.custom` settings (e.g., History, InfluxDB, SQL)\nRevoked write permissions (`write: false`) for unauthorized or inactive states on startup instead of automatically deleting them\nFiltered out sensitive `Parameter.Acs.*` credentials completely from state creation and `Debug.All_Parameters`\nSanitized dynamic `Parameter.*` object IDs against `FORBIDDEN_CHARS` and enabled direct writes via `native.channelId`\nAssigned specific ioBroker state roles (`value.power`, `value.energy`, `value.current`, `value.voltage`, `value.distance`) to `Live.*` states\nStandardized all log messages, state names, and `jsonConfig` base keys to English",
         "de": "Admin-Button hinzugefügt, um verwaiste `Parameter.*`- und `Control.*`-Status manuell zu bereinigen und gleichzeitig aktive `common.custom`-Werte zu schützen (z. B. History, InfluxDB, SQL)\nSchreibzugriff (`write: false`) für unautorisierte oder inaktive Zustände beim Start entzogen, statt sie automatisch zu löschen\nSensible `Parameter.Acs.*`-Daten aus State Creation und `Debug.All_Parameters` komplett ausgefiltert\nDynamische `Parameter.*` Objekt-IDs gegen `FORBIDDEN_CHARS` bereinigt und Direct Writes über `Native.ChannelID` aktiviert\nHat bestimmte ioBroker-Statusrollen (`value.power`, `value.energy`, `value.current`, `value.voltage`, `value.distance`) den Status `Live.*` zugewiesen\nStandardisiert alle Logs, Bundesnamen und `JsonConfig`-Basisschlüssel auf Englisch",
@@ -81,19 +94,6 @@
         "pl": "+ (SpongeTron86) fix: usuń określony czas harmonogramu z konfiguracji zależnej\n                feat: dodaj symbol zastępczy dla przyszłych zmian w ChangeLog_old.md",
         "uk": "+ (SpongeTron86) виправлення: видаліть певний час розкладу з залежної конфігурації\n                feat: додати заповнювач для майбутніх змін у changelog_old.md",
         "zh-cn": "+ (Spongetron86) 修复：从 dependabot 配置中删除特定的计划时间\n                壮举：在 ChangeLog_old.md 中为将来的更改添加占位符"
-      },
-      "0.1.11": {
-        "en": "feat: update README files for improved documentation and add German translation",
-        "de": "Feat: Readme-Dateien für bessere Dokumentation und deutsche Übersetzung",
-        "ru": "подвиг: обновите файлы README для улучшения документации и добавьте перевод на немецкий язык",
-        "pt": "feat: atualize o README para melhorar a documentação e traduzir em alemão",
-        "nl": "prestatie: README-bestanden bijwerken voor betere documentatie en Duitse vertaling toevoegen",
-        "fr": "exploit : mise à jour des fichiers README pour améliorer la documentation et les traduire en allemand",
-        "it": "feat: aggiorna i file README e aggiungi la traduzione in tedesco",
-        "es": "hazaña: actualizar los archivos README para mejorar la documentación y añadir la traducción al alemán",
-        "pl": "feat: zaktualizuj pliki README w celu poprawy dokumentacji i dodaj tłumaczenie niemieckie",
-        "uk": "feat: оновити файли README для покращення документації та додати німецький переклад",
-        "zh-cn": "壮举：更新自述文件以改进文档并添加德语翻译"
       }
     },
     "titleLang": {

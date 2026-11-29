@@ -53,7 +53,7 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.1 (2026-11-29)
 * (SpongeTroN86) Sanitized parameter object IDs strictly to `[a-zA-Z0-9_-]` per segment while preserving channel hierarchy
 * (SpongeTroN86) Linked `CHANGELOG_OLD.md` in `README.md`
 
@@ -78,15 +78,7 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 * (SpongeTroN86) feat: add expert mode option (`expertMode`) to toggle creation of raw `Parameter.*` states
 * (SpongeTroN86) feat: automatically filter and clean up `Control.*` and `Parameter.*` states based on user permissions (User vs. Installer)
 
-### 0.2.0 (2026-11-20)
-
-* (SpongeTroN86) **BREAKING CHANGE:** Standardized all `Live.*` and `Control.*` state IDs to English naming conventions (existing scripts and visualizations must be updated)
-* (SpongeTroN86) feat: add control states for charging current limit (`AcALim`), charging lock (`ChrgLok`), and target charging plan (`Plan.En`, `Plan.DurTmm`, `Plan.StopTm`)
-* (SpongeTroN86) feat: add date-to-epoch helper state (`Control.planTargetTimeInput`)
-* (SpongeTroN86) feat: add 5-second rate limit, duplicate filtering, session energy validation, and automatic state reset on blocked commands
-
 [Older versions](CHANGELOG_OLD.md)
-
 
 ## License
 
