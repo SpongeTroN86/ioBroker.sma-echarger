@@ -53,7 +53,7 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.2 (2026-11-29)
 * (SpongeTroN86) Fixed integration test setup by updating `@iobroker/testing` / setting `JS_CONTROLLER_VERSION`
 
 ### 0.5.1 (2026-11-29)
@@ -76,10 +76,6 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 ### 0.3.2 (2026-11-21)
 * (SpongeTroN86) fix: create missing parent channels (`Debug`, `Control`, and `Parameter.*` sub-channels) in object tree
 * (SpongeTroN86) fix: use standard ioBroker state roles (`level`) for writable control states
-
-### 0.3.0 (2026-11-20)
-* (SpongeTroN86) feat: add expert mode option (`expertMode`) to toggle creation of raw `Parameter.*` states
-* (SpongeTroN86) feat: automatically filter and clean up `Control.*` and `Parameter.*` states based on user permissions (User vs. Installer)
 
 [Older versions](CHANGELOG_OLD.md)
 

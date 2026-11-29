@@ -2,8 +2,21 @@
   "common": {
     "name": "sma-echarger",
     "messagebox": true,
-    "version": "0.5.1",
+    "version": "0.5.2",
     "news": {
+      "0.5.2": {
+        "en": "Fixed integration test setup by updating `@iobroker/testing` / setting `JS_CONTROLLER_VERSION`",
+        "de": "Das Integrationstest-Setup wurde behoben, indem `@iobroker /testing`/`JS_CONTROLLER_VERSION` geändert wurde",
+        "ru": "Исправлена настройка интеграционного теста путем обновления `@iobroker /testing`/настройки `JS_CONTROLLER_VERSION`",
+        "pt": "Teste de integração corrigido ao atualizar `@iobroker /testing`/setting `JS_CONTROLLER_VERSION`",
+        "nl": "Instelling van de integratietest is opgelost door `@iobroker /testing`/instelling `JS_CONTROLLER_VERSION` te updaten",
+        "fr": "Correction des tests d'intégration en mettant à jour `@iobroker /testing`/en réglant `JS_CONTROLLER_VERSION`",
+        "it": "Test di integrazione fisso aggiornando @iobroker /testing /impostando JS_CONTROLLER_VERSION",
+        "es": "Configuración de prueba de integración fija actualizando `@iobroker /testing`/configurando `JS_CONTROLLER_VERSION`",
+        "pl": "Poprawiono konfigurację testu integracji poprzez aktualizację `@iobroker /testing`/ustawienie `JS_CONTROLLER_VERSION`",
+        "uk": "Виправлено налаштування тесту інтеграції шляхом оновлення `@iobroker /testing`/налаштування `JS_CONTROLLER_VERSION`",
+        "zh-cn": "通过更新 @iobroker /testing /设置 `JS_CONTROLLER_VERSION` 来修复集成测试设置"
+      },
       "0.5.1": {
         "en": "Sanitized parameter object IDs strictly to `[a-zA-Z0-9_-]` per segment while preserving channel hierarchy\nLinked `CHANGELOG_OLD.md` in `README.md`",
         "de": "Parameter-Objekt-IDs strikt auf `[a-zA-Z0-9_-]` pro Segment unter Beibehaltung der Kanalhierarchie\nLink zu `Changelog_OLD.md` in `README.md`",
@@ -81,19 +94,6 @@
         "pl": "BREAKING CHANGE: Ujednolicono wszystkie identyfikatory punktów danych Live.* i Control.* na język angielski. Dodano stany sterowania dla limitu prądu ładowania, blokady ładowania i planu ładowania (w tym pomocnik konwersji daty na Epoch), a także 5-sekundowy limit częstotliwości, walidację energii sesji i automatyczne resetowanie.",
         "uk": "BREAKING CHANGE: Усі ідентифікатори точок даних Live.* та Control.* стандартизовано англійською мовою. Додано стани керування для обмеження струму заряджання, блокування заряджання та плану заряджання (включно з помічником перетворення дати в Epoch), а також 5-секундне обмеження частоти, перевірку енергії сесії та автоматичне скидання.",
         "zh-cn": "BREAKING CHANGE：所有 Live.* 和 Control.* 数据点 ID 已统一为英文命名。添加了充电电流限制、充电锁定和目标充电计划（包括日期转 Epoch 辅助点）的控制状态，以及 5 秒速率限制、会话电量验证和自动状态重置功能。"
-      },
-      "0.1.12": {
-        "en": "+(SpongeTroN86) fix: remove specific schedule time from dependabot configuration\n                feat: add placeholder for future changes in CHANGELOG_OLD.md",
-        "de": "+ (Spongetron 86) fix: Bestimmte Zeit aus der Dependabot-Konfiguration entfernen\n                feat: Platzhalter für zukünftige Änderungen in CHANGELOG_OLD.md",
-        "ru": "+ (SpongeTron86) исправление: удаление определенного времени расписания из конфигурации dependabot\n                подвиг: добавьте заполнитель для будущих изменений в Changelog_old.md",
-        "pt": "+ (SpongeTron86) fix: remove o horário da configuração do Dependabot\n                feat: adicione espaço para futuras mudanças em CHANGELOG_OLD.md",
-        "nl": "+ (SpongeTron86) fix: specifieke geplande tijd verwijderen uit de Dependabot-configuratie\n                feat: voeg een tijdelijke aanduiding toe voor toekomstige wijzigingen in CHANGELOG_OLD.md",
-        "fr": "+ (SpongeTron86) Fix : suppression d'une heure précise de la configuration Dependabot\n                exploit : ajouter un espace pour les modifications à venir dans CHANGELOG_OLD.md",
-        "it": "+ (SpongeTron86) fix: rimuove l'orario specifico da Dependabot\n                feat: aggiungere un segnaposto a Changelog_old.md",
-        "es": "+ (SpongeTron86) Corrección: eliminar una hora específica de la configuración del dependabot\n                hazaña: añadir un marcador para futuros cambios en ChangeLog_old.md",
-        "pl": "+ (SpongeTron86) fix: usuń określony czas harmonogramu z konfiguracji zależnej\n                feat: dodaj symbol zastępczy dla przyszłych zmian w ChangeLog_old.md",
-        "uk": "+ (SpongeTron86) виправлення: видаліть певний час розкладу з залежної конфігурації\n                feat: додати заповнювач для майбутніх змін у changelog_old.md",
-        "zh-cn": "+ (Spongetron86) 修复：从 dependabot 配置中删除特定的计划时间\n                壮举：在 ChangeLog_old.md 中为将来的更改添加占位符"
       }
     },
     "titleLang": {
