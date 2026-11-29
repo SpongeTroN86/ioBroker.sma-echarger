@@ -85,7 +85,7 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 
 MIT License
 
-Copyright (c) 2026 SpongeTroN <rolf@bunter-waeschekorb.de>
+Copyright (c) 2026 SpongeTroN86 <rolf@bunter-waeschekorb.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

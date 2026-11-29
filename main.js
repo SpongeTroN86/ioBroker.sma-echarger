@@ -311,8 +311,25 @@ class SmaEcharger extends utils.Adapter {
 		this.editableMap = {};
 	}
 
+	/**
+	 * @param {string} id - Raw SMA parameter ID (e.g. "Parameter.Spdwr.ActlIp[]")
+	 * @returns {string} Sanitized ioBroker object ID
+	 */
 	sanitizeId(id) {
-		return id.replace(/\[\]$/, '').replace(this.FORBIDDEN_CHARS, '_');
+		if (!id) {
+			return '';
+		}
+		return id
+			.replace(/\[\]$/, '')
+			.split('.')
+			.map(segment =>
+				segment
+					.replace(/[^a-zA-Z0-9_-]/g, '_')
+					.replace(/_{2,}/g, '_')
+					.replace(/^_+|_+$/g, ''),
+			)
+			.filter(Boolean)
+			.join('.');
 	}
 
 	async onReady() {
