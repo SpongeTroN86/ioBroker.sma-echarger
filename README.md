@@ -53,7 +53,7 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.5.0 (2026-11-29)
 * (SpongeTroN86) Added admin button to manually clean up orphaned `Parameter.*` and `Control.*` states while protecting states with active `common.custom` settings (e.g., History, InfluxDB, SQL)
 * (SpongeTroN86) Revoked write permissions (`write: false`) for unauthorized or inactive states on startup instead of automatically deleting them
 * (SpongeTroN86) Filtered out sensitive `Parameter.Acs.*` credentials completely from state creation and `Debug.All_Parameters`
@@ -80,12 +80,6 @@ This adapter connects your [**SMA eCharger**](https://www.sma.de/produkte/ladelo
 * (SpongeTroN86) feat: add control states for charging current limit (`AcALim`), charging lock (`ChrgLok`), and target charging plan (`Plan.En`, `Plan.DurTmm`, `Plan.StopTm`)
 * (SpongeTroN86) feat: add date-to-epoch helper state (`Control.planTargetTimeInput`)
 * (SpongeTroN86) feat: add 5-second rate limit, duplicate filtering, session energy validation, and automatic state reset on blocked commands
-
-### 0.1.12 (2026-11-20)
-
-* (SpongeTroN86) fix: remove specific schedule time from dependabot configuration
-  feat: add placeholder for future changes in CHANGELOG_OLD.md
-
 
 ## License
 
