@@ -1,6 +1,6 @@
 {
   "name": "iobroker.sma-echarger",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Anbindung eines SMA eChargers. Lesen und Steuern",
   "author": {
     "name": "SpongeTroN86",

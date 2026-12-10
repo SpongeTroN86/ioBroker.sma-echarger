@@ -2,8 +2,21 @@
   "common": {
     "name": "sma-echarger",
     "messagebox": true,
-    "version": "0.5.2",
+    "version": "0.5.3",
     "news": {
+      "0.5.3": {
+        "en": "Updated `Control.inverterMaxPower` (`Parameter.Inverter.WMax`) value range to support negative values (down to `-11000` W / `-1380` W) required since SMA eCharger firmware `2.7.33.R`",
+        "de": "Der Wertebereich von `Control.InverterMaxPower` (`Parameter.Inverter.WMax`) unterstützt nun negative Werte (bis zu `-11000 W/`-1380` W) seit der SMA eCharger-Firmware `2.7.33.R`",
+        "ru": "Обновлен диапазон значений «Control.InverterMaxPower» (`Parameter.inverter.wmax`) для поддержки отрицательных значений (до `-11000 Вт/ `-1380` Вт), необходимых с прошивки SMA eCharger `2.7.33.R`",
+        "pt": "Faixa de valores `control.inverterMaxPower` (`parameter.inverter.wmax`) atualizada para suportar valores negativos (até `-11000` W/`-1380` W) exigida desde o firmware SMA eCharger `2.7.33.R`",
+        "nl": "Bijgewerkt waardebereik van `Control.InverterMaxPower` (`Parameter.Inverter.WMax`) ter ondersteuning van negatieve waarden (tot `-11000` W/`-1380` W), vereist sinds de firmware van de SMA eCharger `2.7.33.R`",
+        "fr": "La plage de valeurs « Control.InverterMaxPower » (« Parameter.Inverter.WMax ») a été mise à jour pour prendre en charge les valeurs négatives (jusqu'à -1100 W/1380 W) depuis le firmware SMA eCharger 2.7.33.R",
+        "it": "Intervallo di valori `Parameter.inverterMaxPower` aggiornato per supportare valori negativi (fino a `-11000` W/ `-1380` W) richiesti dal firmware SMA eCharger `2.7.33.R`",
+        "es": "Se actualizó el rango de valores de `Control.InverterMaxPower` (`Parameter.inverter.Wmax`) para admitir los valores negativos (hasta -11000 W/`-1380 W) requeridos desde el firmware del SMA eCharger `2.7.33.R`",
+        "pl": "Zaktualizowano zakres wartości `Control.InverterMaxPower` (`Parameter.Inverter.WMax`) do obsługi wartości ujemnych (do `-11000` W/`-1380` W) wymaganych od oprogramowania sprzętowego SMA eCharger `2.7.33.R`",
+        "uk": "Оновлений діапазон значень `Control.inverterMaxPower` (`Parameter.inverter.wmax`) для підтримки негативних значень (до `-11000` Вт/ `-1380` Вт), необхідних після мікропрограми SMA eCharger `2.7.33.R`",
+        "zh-cn": "更新了 `Control.inverterMaxPower`（`parameter.Inverter.wmax`）值范围，以支持自 SMA eCharger 固件 `2.7.33.R`以来所需的负值（低至`-11000` W/`-1380` W）"
+      },
       "0.5.2": {
         "en": "Fixed integration test setup by updating `@iobroker/testing` / setting `JS_CONTROLLER_VERSION`",
         "de": "Das Integrationstest-Setup wurde behoben, indem `@iobroker /testing`/`JS_CONTROLLER_VERSION` geändert wurde",
@@ -81,19 +94,6 @@
         "pl": "feat: dodaj opcję trybu eksperta (`ExpertMode`), aby przełączyć tworzenie surowych stanów `Parameter.*`\nfeat: automatyczne filtrowanie i czyszczenie stanów `Control.*` i `Parameter.*` w oparciu o uprawnienia użytkownika (użytkownik kontra instalator)",
         "uk": "feat: додати параметр експертного режиму (`ExpertMode`) для перемикання створення необроблених станів `Parameter.*`\nfeat: автоматично фільтрує та очищає стани `Control.*` та `Parameter.*` на основі дозволів користувача (Користувач проти Інсталятора)",
         "zh-cn": "壮举：添加专家模式选项 (`ExpertMode`) 来切换原始`参数.*`状态的创建\n壮举：根据用户权限（用户与安装程序）自动筛选和清理 `Control.*` 和 `Parameter.*` 状态"
-      },
-      "0.2.0": {
-        "en": "BREAKING CHANGE: Standardized all Live.* and Control.* state IDs to English. Added control states for charging current limit, charging lock, and target charging plan (including date-to-epoch helper), plus 5-second rate limit, session energy validation, and automatic state reset.",
-        "de": "BREAKING CHANGE: Alle Live.*- und Control.*-Datenpunkt-IDs auf Englisch vereinheitlicht. Steuerungsdatenpunkte für Ladestrombegrenzung, Ladesperre und Ladeplan (inkl. Datums-Hilfspunkt) sowie 5-Sekunden-Rate-Limit, Sitzungsenergie-Prüfung und automatischer Reset hinzugefügt.",
-        "ru": "BREAKING CHANGE: Все идентификаторы точек данных Live.* и Control.* стандартизированы на английском языке. Добавлены точки управления для ограничения тока зарядки, блокировки зарядки и плана зарядки (включая помощник преобразования даты), а также 5-секундное ограничение частоты, проверка энергии сессии и автоматический сброс.",
-        "pt": "BREAKING CHANGE: Todos os IDs de pontos de dados Live.* e Control.* foram padronizados para inglês. Adicionados estados de controle para limite de corrente de carregamento, bloqueio de carregamento e plano de carregamento (incluindo auxiliar de data para Epoch), além de limite de taxa de 5 segundos, validação de energia da sessão e redefinição automática.",
-        "nl": "BREAKING CHANGE: Alle Live.*- en Control.*-datapunt-ID's gestandaardiseerd naar het Engels. Besturingspunten toegevoegd voor laadstroomlimiet, laadblokkering en laadplan (inclusief datum-naar-Epoch-hulpprogramma), plus een snelheidslimiet van 5 seconden, sessie-energievalidatie en automatische reset.",
-        "fr": "BREAKING CHANGE : Tous les identifiants de points de données Live.* et Control.* ont été standardisés en anglais. Ajout des états de contrôle pour la limite de courant de charge, le verrouillage de charge et le plan de charge (y compris l'assistant date vers Epoch), ainsi qu'une limite de débit de 5 secondes, la validation de l'énergie de session et la réinitialisation automatique.",
-        "it": "BREAKING CHANGE: Tutti gli ID dei datapoint Live.* e Control.* sono stati standardizzati in inglese. Aggiunti stati di controllo per limite di corrente di ricarica, blocco di ricarica e piano di ricarica (incluso helper data-to-Epoch), oltre a limite di frequenza di 5 secondi, convalida dell'energia della sessione e ripristino automatico.",
-        "es": "BREAKING CHANGE: Todos los ID de puntos de datos Live.* y Control.* se estandarizaron al inglés. Se agregaron estados de control para el límite de corriente de carga, bloqueo de carga y plan de carga (incluido el asistente de fecha a Epoch), además de límite de velocidad de 5 segundos, validación de energía de sesión y restablecimiento automático.",
-        "pl": "BREAKING CHANGE: Ujednolicono wszystkie identyfikatory punktów danych Live.* i Control.* na język angielski. Dodano stany sterowania dla limitu prądu ładowania, blokady ładowania i planu ładowania (w tym pomocnik konwersji daty na Epoch), a także 5-sekundowy limit częstotliwości, walidację energii sesji i automatyczne resetowanie.",
-        "uk": "BREAKING CHANGE: Усі ідентифікатори точок даних Live.* та Control.* стандартизовано англійською мовою. Додано стани керування для обмеження струму заряджання, блокування заряджання та плану заряджання (включно з помічником перетворення дати в Epoch), а також 5-секундне обмеження частоти, перевірку енергії сесії та автоматичне скидання.",
-        "zh-cn": "BREAKING CHANGE：所有 Live.* 和 Control.* 数据点 ID 已统一为英文命名。添加了充电电流限制、充电锁定和目标充电计划（包括日期转 Epoch 辅助点）的控制状态，以及 5 秒速率限制、会话电量验证和自动状态重置功能。"
       }
     },
     "titleLang": {
