@@ -207,8 +207,8 @@ function getControlStates(editableMap = {}, carConsumption) {
 				type: 'number',
 				role: 'level',
 				unit: 'W',
-				min: 4500,
-				max: 11000,
+				min: -11000,
+				max: -1380,
 				read: true,
 				write: true,
 			},
@@ -228,6 +228,7 @@ function getControlStates(editableMap = {}, carConsumption) {
 			},
 			native: {},
 		},
+		/*
 		{
 			id: 'Control.inverterMaxPower',
 			channelId: 'Parameter.Inverter.WMax',
@@ -237,12 +238,12 @@ function getControlStates(editableMap = {}, carConsumption) {
 				type: 'number',
 				role: 'level',
 				unit: 'W',
-				min: 4500,
-				max: 11000,
+				min: -11000,
+				max: -1380,
 				read: true,
 				write: true,
 			},
-		},
+		},*/
 		{
 			id: 'Control.planTargetRange',
 			channelId: '',
